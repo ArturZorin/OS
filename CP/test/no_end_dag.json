@@ -1,0 +1,1 @@
+﻿{"max_parallel":2,"jobs":[{"id":1,"deps":[2],"duration_ms":100},{"id":2,"deps":[1],"duration_ms":100}]}

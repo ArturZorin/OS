@@ -77,7 +77,7 @@ DWORD WINAPI Multiple_parallel(LPVOID params) {
     }
 
     return 0;
-} 
+}
 
 double Create_threads(int n, Complex (*A)[n], Complex (*B)[n], Complex (*result)[n], int max_threads) {
 
@@ -218,7 +218,7 @@ int main(int argc, char** argv) {
 
     double par_time = Create_threads(n, (Complex (*)[n])A, (Complex (*)[n])B, (Complex (*)[n])result_par, max_threads);
 
-    if (par_time < 0) {
+    if (par_time <= 0) {
         free(A);
         free(B);
         free(result_seq);
